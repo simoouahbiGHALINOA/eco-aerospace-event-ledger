@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-aerospace-event-ledger",
+  "iv": "DwTPDR4DF1pC_kzd",
+  "authTag": "28BfOEB3IkjMu1uBoVriNg",
+  "ciphertext": "8tz6excA6uoD_sSZA1QaEtBPj8_dlVWnmkVsH4gAZ5Nv7ASVEFmxk-s4xK-pLeaLNshoTNdeG6MbvnHxMkpKq4r6i_bm3yaoNJ60Za0meUd3TcUWEFfWBXd6GRDvu_2g9NJVG4T5CfTSL4zliCJUQGXCO7FhZJv7BVExRt0vwUltkmMmQdWgQzX0pX29Cw0DQRQnNku-wKzxHg3XXRnqYFJWjZOi_aklGf8B0POqCPhJHK-aDenpqOvini3sAA2Qwtq1VCiLsQ6qoHjcrClFKDgiD0-_tJDlu0s0SOAacGitYSMCqed52IsyjpxwS23w2AqBOd0EoaFUki2WLexJBelQfqt6ZG3RC9UhvpSpA7YM63Ml4VuiihoddgshW9qwJ7SIp037ceZFnuddEedvFAVEpEue42m7CLm_vXFneP7EVk3rAgvh9gpDipdaV8uiwza-7KrBOYhmz1W7gjmIVh5ePRsC2K4-RPfmR8SSUSnh6hmTivrtGADlg65ADNgWEry7n-h4o1Er5EEgjGkaeFfOuhxtjwIAj_AnnRFBMXVliOU4jZ2nOfpejhF572hvQtonLk25WFGJuc4_xlBERmRgSy_G5g1nQdlF1zH7uA4_TYnx8HBP-POm92CD71tAymoGJsEzi4PReDFYpoGz2lCJM0onIUoSy5g2rhFghu_m1tYRxzZ2dtVVyoDZUO-uFUZosMa-bz_z4tepLr7-SJq-4x-IJaUXcWOAIqXbEeWW2FOuKdTmUYeV_7tebHzC2cRI8Q",
+  "encryptedAt": "2026-12-11T04:55:10.309Z"
+}
